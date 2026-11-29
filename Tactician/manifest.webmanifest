@@ -1,0 +1,10 @@
+{
+  "name": "Estratega",
+  "short_name": "Estratega",
+  "description": "Tactical turn-based strategy board game of flags, terrain, and battlefield mastery.",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#14100e",
+  "theme_color": "#14100e"
+}

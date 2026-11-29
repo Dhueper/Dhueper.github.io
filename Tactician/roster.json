@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-27T13:27:08Z",
+  "anchor": "csem_v1_bot2",
+  "anchorElo": 1200,
+  "agents": [
+    {
+      "id": "rl_grandmaster",
+      "tier": "grandmaster",
+      "title": "RL Grandmaster",
+      "badge": "ARENA CHAMPION",
+      "elo": 1633,
+      "modelUrl": "/estratega_rl_grandmaster.bin",
+      "temperature": 0.0,
+      "accent": "#c084fc",
+      "sourceRun": "selfplay_20261127_104438",
+      "step": 99942400,
+      "avgScore": 0.787,
+      "minScore": 0.6535,
+      "description": "Top Arena champion (selfplay_20261127_104438, 150M steps). Sharp greedy tactical & endgame play."
+    },
+    {
+      "id": "rl_veteran",
+      "tier": "veteran",
+      "title": "RL Veteran",
+      "badge": "HIGH ELO RL",
+      "elo": 1508,
+      "modelUrl": "/estratega_rl_veteran.bin",
+      "temperature": 0.05,
+      "accent": "#a855f7",
+      "sourceRun": "selfplay_20261127_123219",
+      "step": 299958272,
+      "avgScore": 0.5935,
+      "minScore": 0.3465,
+      "description": "Strong tactical RL commander (selfplay_20261127_123219, 300.0M steps). Balanced aggression and defense."
+    },
+    {
+      "id": "rl_challenger",
+      "tier": "challenger",
+      "title": "RL Challenger",
+      "badge": "MID ELO RL",
+      "elo": 1438,
+      "modelUrl": "/estratega_rl_challenger.bin",
+      "temperature": 0.15,
+      "accent": "#38bdf8",
+      "sourceRun": "selfplay_20261127_102941",
+      "step": 49938432,
+      "avgScore": 0.4792,
+      "minScore": 0.186,
+      "description": "Intermediate RL rival (selfplay_20261127_102941, 50M steps). Great for practicing counter-attacks."
+    },
+    {
+      "id": "rl_apprentice",
+      "tier": "apprentice",
+      "title": "RL Apprentice",
+      "badge": "ENTRY RL",
+      "elo": 1200,
+      "modelUrl": "/estratega_rl_apprentice.bin",
+      "temperature": 0.25,
+      "accent": "#4ade80",
+      "sourceRun": "csem_v1_bot2",
+      "step": 9994240,
+      "avgScore": 0.1403,
+      "minScore": 0.1064,
+      "description": "Accessible RL neural agent (csem_v1_bot2, 10M steps). Learnable tactics with room to outplay."
+    }
+  ]
+}
